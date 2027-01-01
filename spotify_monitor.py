@@ -5,7 +5,7 @@ import io
 from datetime import datetime
 
 URL = "https://kworb.net/spotify/country/global_daily.html"
-LOG_FILE = "novita_classifiche.txt"
+LOG_FILE = "novita_classifiche_2027.txt"
 
 def recupera_spotify_top():
     headers = {'User-Agent': 'Mozilla/5.0'}
